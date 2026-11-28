@@ -1,4 +1,4 @@
-DNA analysis with Curves+ from GROMACS trajectories
+## DNA analysis with Curves+ from GROMACS trajectories
 
 I wanted a way to run Curves+ on lots of MD trajectories without doing every step by hand, and without losing an afternoon to compiler errors each time (the Curves+ source needs a bit of coaxing on modern machines). 
 This repo does the whole job: it takes your GROMACS runs, runs Curves+ and Canal, and gives you plots and spreadsheets of the DNA's helical parameters for every base. It also handles DNA with a modified base, such as 8-oxoguanine,which is what I built it for.
