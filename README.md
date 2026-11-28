@@ -41,7 +41,7 @@ for s in sysA sysB sysC; do sys=$s DATA_DIR=/path/to/data/$s ./process.sh; done
 Want to redo only the later steps? Set `STEPS` at the top, for example `STEPS=(curves canal plot)`. Nothing gets
 overwritten: earlier results are moved into `old_*` folders first.
 
-What you get
+## What you get
 
 For each repeat, you get the DNA topology and trajectory, the Curves+ output, and a folder of Canal results with 
 the time series and histograms for every base.
@@ -50,7 +50,7 @@ For the system as a whole, in `mysys_plots/`:
 - a plot of every parameter along the whole strand
 - two CSV files with each base's numbers, pooled over repeats and for each repeat separately
 - 
-Using a different modified base
+## Using a different modified base
 
 Three things are needed:
 
@@ -64,7 +64,7 @@ one-letter code is the residue name without the `D`, so `DX` is `X`. Pick a lett
 You can Richard Bryce’s repository of Amber files at http://amber.manchester.ac.uk/ and
 look at nucleic acids to see if it is there
 
-If something goes wrong these are the problems I hit myself:
+## If something goes wrong these are the problems I hit myself:
 
 - If you see `Library not loaded ... libgfortran` or `Missing comma between descriptors`, run `./install.sh build` again.
 - If you see `canal.f: command not found`, `CANAL_EXE` should be the program `canal`, not the source file.
@@ -74,7 +74,7 @@ If something goes wrong these are the problems I hit myself:
 
 Still stuck? [Open an issue / email me].
 
-Credit where it's due
+## Credit
 This repo is mostly glue. The real work is done by:
 - Curves+: Lavery et al., *Nucleic Acids Res.* 2009, 37, 5917; Blanchet et al., *Nucleic Acids Res.* 2011, 39, W68
 - Canal: doi:10.1093/nar/gku855
@@ -85,5 +85,6 @@ Please cite them if you use this.
 
 This script was made in house but edited using Claude to try and make it work on other machines. If you have any problems getting it to run feel free to message and ask.
 
-Licence
-[Licence] for the scripts here. Curves+ and Canal have their own terms. [Where the library, force field and parameter files came from, and their licences.]
+## For more great curves info check out
+https://curvesplus.bsc.es/static/doc/Canal_new.pdf
+https://biobb-dna.readthedocs.io/en/latest/curvesplus.html
