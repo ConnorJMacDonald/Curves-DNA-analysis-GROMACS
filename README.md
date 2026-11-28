@@ -7,14 +7,19 @@ it works by
 
 tpr + xtc  ->  topology  ->  trajectory  ->  Curves+  ->  Canal  ->  plots and CSVs
 
-Getting set up
+## Getting set up
 
-You'll need macOS or Linux (on Windows, use WSL), [Miniforge](https://github.com/conda-forge/miniforge), and the Curves+ source code. I can't include that last one, so please download it from its authors.
+You'll need macOS or Linux (on Windows, use WSL), [Miniforge](https://github.com/conda-forge/miniforge), and the Curves+ source code https://curvesplus.bsc.es/misc
 
 git clone [repo address] && cd [repo]
-./install.sh env                              # makes a conda environment called "dna-curves"
+
+./install.sh env                             
+#makes a conda environment called "dna-curves"
+
 conda activate dna-curves
-./install.sh build /path/to/curves+_source    # fixes, then builds Cur+ and canal for your machine
+
+./install.sh build /path/to/curves+_source    
+#fixes, then builds Cur+ and canal for your machine
 
 ## Running it
 
@@ -49,7 +54,7 @@ For the system as a whole, in `mysys_plots/`:
 - one figure per base showing how each helical parameter is distributed
 - a plot of every parameter along the whole strand
 - two CSV files with each base's numbers, pooled over repeats and for each repeat separately
-- 
+
 ## Using a different modified base
 
 Three things are needed:
